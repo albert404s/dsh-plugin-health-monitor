@@ -1,0 +1,29 @@
+{
+  "code": "5e946ae0bb5603b0ecb9ebe964389e6592879c64",
+  "data": "929e5674f330cc94aef84e68779e8aee2346ee98",
+  "sourceFiles": {
+    "config/plugins.json": "d8f96c2a32dbd4208a7a9e9c4c898dd0bdb3f2fd95242526b2fd64f2d51895e1",
+    "package-lock.json": "d13150fe933e70aba678d5ef96a49f7ddcbdbecec1f32c9268dc848cdc00d394",
+    "src/lib/types.ts": "52c84c2e05d3cea2a4dde5a6a12095c4c99f9fc088a339428bc0ea1ac6a01310",
+    "src/lib/scoring.ts": "6a7eba6e39ed6e260291fae5c58528cd9c19658df7f42adcbb548390ef3b2816",
+    "src/lib/filters.ts": "6d00b1db23b97dbd3d8eae770720841840910f4b826181c9b643b7fa8b06232d",
+    "src/lib/downloads.ts": "c8727f276f09b6fc62e4db5a5805d6a12fc8e6130d03b54d78ad0fc0802a54f4",
+    "src/lib/data-quality.ts": "ea4faf17353c9e68ca1aedf7885af4a6f77e5d86592c8dbc014b9352465587da",
+    "src/lib/comparison.ts": "a56f54c542954a124753ec3b93757ff00055ee660a219dbaa09558612424a28f",
+    "src/lib/format.ts": "5e10419c6b1ec7bf986105cb55b781fc160cf9c6fdcc17422a5d116a6e17084b",
+    "src/lib/insights.ts": "1448ffadf7c720008ab0cea07d04c1399a175e6d62a2af08dd0671c97c0900f4",
+    "src/components/Insights.tsx": "f79569779419347f23656d8248906a75bafdc3136770368cda5ffa2025a8e958",
+    "src/components/PluginExplorer.tsx": "887b0f4af62e98b91766ba3852baadcacd811bfb3c8e618c1a8a8d34aa1d3a57"
+  },
+  "dataFiles": {
+    "latest.json": "e94277136528b38ec8c2e1d592842d82de6a47d493f22e38e1edf26eced9df7b",
+    "history.json": "ff86bee7de7765c883c6555e6ad15ba509fd899a69a67795900dca24a9c64591",
+    "status.json": "06853a5e0ff002ee9026726cf4b882bbf0fe35113f81f22d454cead4ee24d548",
+    "catalog.json": "ecb50fe354408b35c245c6c242bec55eb4c9b85164b6906b7584b5b421d637f1",
+    "collection-report.json": "c218313e6e2cb467f0db9164a2c1d3b4dd0e9fd743af504c1b18769481f5b34a",
+    "collection-settings.json": "a287cccd90b175972da8f1a0fb5e84b8d52bba6bb6a7b913e886ba3586c28871",
+    "collection-control.json": "4251afe9af2953fd6c7a5b36a9077cdb882c7154a6338804fc4da2a44d836b2e",
+    "snapshots/2026-10-23T08-18-04-986Z.json": "4acd998f0ba8db6406ef16bf43ba778d1fc76fb7b9e079ee97e8671027c61598",
+    "snapshots/2026-10-20T10-57-19-453Z.json": "33528d14093b8dd41a31fbcf66715724d16e5c22be08cb208508d402f9858102"
+  }
+}
