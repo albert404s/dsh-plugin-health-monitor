@@ -4,7 +4,7 @@
 
 一个独立 Web 数据分析站，面向 DSH 插件使用者、程序员与计算机专业学生。它不是 DSH 宿主插件，而是对公开插件生态进行数据采集、信息检索、指标计算与可视化的本科《信息检索》课程项目。
 
-- 真实数据：20 个经人工核验的 DSH 插件仓库
+- 数据范围以快照为准。20 个手工种子经发现和核验扩展为目录，[2026-10-23 基线](docs/BASELINE.md)中有 50 个目录条目、49 条有效记录。
 - 四个独立维度：关注度、维护活跃度、关注事项、数据完整度
 - 导航：概览、插件库、生态分布、插件对比、数据与方法；插件详情从内容进入
 - 自动化：GitHub Actions 仅手动采集，独立 `data` 分支保留历史，构建并部署 GitHub Pages
@@ -19,12 +19,14 @@
 
 > 界面截图来自本仓库真实快照。ORBIT 版本使用和验收说明见 [ORBIT 交付说明](docs/ORBIT-DELIVERY.md)，评分评估见 [修订规范](docs/SCORING-REVIEW.md)。
 
+[项目状态](ORBIT-STATUS.md) · [固定版本复核](docs/BASELINE.md) · [检索评测设计](docs/RETRIEVAL-EVALUATION.md)
+
 ## 快速开始
 
 要求 Node.js **≥ 22.19**（推荐 24）与 npm。
 
 ```bash
-npm install
+npm ci
 npm run data:pull   # 从 data 分支拉取最新真实快照
 npm run dev         # http://127.0.0.1:5173
 ```
@@ -63,7 +65,8 @@ npm.cmd run dev
 | `npm run typecheck` | TypeScript 全量类型检查 |
 | `npm test` | Vitest 单元测试（评分、筛选、HTTP、快照） |
 | `npm run test:e2e` | Playwright 浏览器验收测试 |
-| `npm run assess:model` | 重建真实快照评分评估报告 |
+| `npm run assess:model -- <旧快照路径> <新报告路径>` | 对照 1.1.0 与 2.0.0，需使用[指定的旧快照](docs/BASELINE.md)，最新快照不能替代 |
+| `node scripts/verify-baseline.mjs <基线数据目录>` | 用 Node 24 离线核对固定输入、重算评分并检查检索行为 |
 | `npm run check:dist` | 扫描生产构建中的 Token 形态 |
 
 ## 页面与功能
@@ -120,7 +123,7 @@ scripts/       采集、评分辅助、数据准备、构建检查
 src/           React 前端、类型、评分模块、图表
 tests/unit/    评分、筛选、HTTP、快照单元测试
 tests/e2e/     Playwright 浏览器验收
-.github/       CI、部署、定时更新工作流
+.github/       CI、部署、手动采集工作流
 ```
 
 ## 数据采集口径
@@ -186,7 +189,7 @@ tests/e2e/     Playwright 浏览器验收
 3. 合并 PR 后 `deploy.yml` 会自动运行，或在 Actions 手动运行。
 4. 项目站地址：`https://albert404s.github.io/dsh-plugin-health-monitor/`（Pages 已启用，合并后由工作流发布）。
 
-## 测试结果
+## 历史测试结果
 
 截至 2026-10-22，本地 codex/data-controls；数据仍为 2026-10-20 18:57（UTC+8）的 20 个插件快照：
 
